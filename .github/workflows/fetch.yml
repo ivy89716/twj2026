@@ -1,0 +1,30 @@
+name: fetch-audio
+
+on:
+  push:
+    paths:
+      - "run.py"
+      - ".github/workflows/fetch.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mutagen
+        run: pip install --quiet mutagen
+      - name: Download
+        run: python3 run.py
+      - name: Commit audio
+        run: |
+          git config user.name "audio-bot"
+          git config user.email "audio-bot@users.noreply.github.com"
+          git config --local http.postBuffer 1572864000
+          git add -A audio
+          git commit -m "audio: 26 episodes" || true
+          git push
