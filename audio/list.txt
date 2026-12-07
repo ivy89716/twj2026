@@ -1,0 +1,33 @@
+The Week Junior Show 2026 · 下载完成清单
+成功 0 集 / 失败 26 集
+
+编号  日期    状态  标题
+------------------------------------------------------------------------
+W01  01-09  XX  Is it OK to sell Dinosaur Fossils at Auction?
+W02  01-16  XX  National Year of Reading and retro tech
+W03  01-23  XX  Artemis II and a model Sun
+W04  01-30  XX  National Storytelling Week and return of the lynx
+W05  02-13  XX  Winter Olympics and sending humans to space
+W06  03-06  XX  What's happening in the Middle East?
+W07  03-20  XX  How hedgehogs hear and Parliament leaving London
+W08  04-10  XX  Artemis II and wiggly bee bums
+W09  04-17  XX  School dinners and Daddy Pig's London Marathon
+W10  05-01  XX  Giant tiramisu and an amazing axolotl rescue
+W11  05-08  XX  David Attenborough's 100th birthday
+W12  05-15  XX  Campfires in the Cairngorms and top secret UFO files
+W13  07-03  XX  Sports day and beavers in your city
+W14  07-10  XX  The Hope Issue: Drone rescues and robot octopuses
+W15  07-17  XX  The Bayeux Tapestry and Neil the Seal
+W16  07-31  XX  Number 10 North and noisy museums
+W17  08-07  XX  Farming octopuses and the missing space pen
+W18  08-14  XX  Lucky lotto ticket and giant cars
+W19  08-21  XX  Total solar eclipse and hidden gold
+W20  08-28  XX  Runny egg warning and Snowdon queues
+W21  09-11  XX  Fast fashion fees and a fossil hunter’s blue plaque
+W22  09-18  XX  Slowing down AI and woolly glaciers
+W23  10-09  XX  Hope for wildlife and world champion porridge
+W24  11-06  XX  Talking about cancer and the US midterms
+W25  11-20  XX  Ukraine’s Starshield plea and pineapple on pizza
+W26  12-04  XX  Pioneering astronauts and smaller Brussels sprouts
+
+失败：W01, W02, W03, W04, W05, W06, W07, W08, W09, W10, W11, W12, W13, W14, W15, W16, W17, W18, W19, W20, W21, W22, W23, W24, W25, W26
