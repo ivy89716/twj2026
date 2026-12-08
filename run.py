@@ -219,8 +219,8 @@ def fetch(r):
             notes.append(("直连 " if is_direct else "原链 ") + note)
             if ok and os.path.exists(dst) and os.path.getsize(dst) > 1_000_000:
                 sz = os.path.getsize(dst)
-                if r["size"] and abs(sz - r["size"]) > r["size"] * 0.2:
-                    notes.append("大小异常 %d/%d" % (sz, r["size"]))
+                if r["size"] and sz < r["size"] * 0.5:
+                    notes.append("疑似不完整 %d/%d" % (sz, r["size"]))
                     os.remove(dst)
                     continue
                 os.replace(dst, os.path.join(OUT, r["file"]))
@@ -232,6 +232,9 @@ def fetch(r):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
+    git("config", "user.name", "audio-bot")
+    git("config", "user.email", "audio-bot@users.noreply.github.com")
+    git("config", "--local", "http.postBuffer", "2147483648")
     log("=== 启动 python %s" % sys.version.split()[0])
     du = shutil.disk_usage("/")
     log("磁盘剩余 %.1fGB" % (du.free / 1e9))
@@ -255,6 +258,11 @@ def main():
     fails = []
     cleaned = False
     for n, r in enumerate(rows, 1):
+        have = os.path.join(OUT, r["file"])
+        if os.path.exists(have) and os.path.getsize(have) > 1_000_000:
+            ok += 1
+            log("%02d/%d SKIP 已存在 %.1fMB" % (n, len(rows), os.path.getsize(have) / 1e6))
+            continue
         good, note, notes = fetch(r)
         if good:
             ok += 1
