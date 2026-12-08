@@ -265,3 +265,43 @@ t
 [03:19:44] 06/69 SKIP 已存在 46.2MB
 [03:19:44] 07/69 SKIP 已存在 73.6MB
 [03:19:46] 08/69 OK  51.5MB  08-2026-06-19-How the Scientific Method Works.mp3
+[03:20:12] 09/69 OK  53.8MB  09-2026-06-19-Legs! Legs! Legs! (The Periodic Table).mp3
+[03:20:14] 10/69 OK  53.4MB  10-2026-02-12-How Lasers Work.mp3
+[03:20:14] 11/69 SKIP 已存在 58.8MB
+[03:20:14] 12/69 SKIP 已存在 41.1MB
+[03:20:15] 13/69 OK  54.1MB  13-2026-07-07-Kola The World’s Deepest Hole.mp3
+[03:20:17] 14/69 OK  16.3MB  14-2026-11-04-Short Stuff Weather Balloons.mp3
+[03:20:18] 15/69 OK  12.9MB  15-2026-11-18-Short Stuff How Much Does A Cloud Weigh.mp3
+[03:20:18] 16/69 SKIP 已存在 53.9MB
+[03:20:18] 17/69 SKIP 已存在 58.1MB
+[03:20:18] 18/69 SKIP 已存在 60.6MB
+[03:20:20] 19/69 OK  50.6MB  19-2026-03-20-The Fascinating History of Dandelions.mp3
+[03:20:20] 20/69 SKIP 已存在 59.2MB
+[03:20:20] 21/69 SKIP 已存在 61.9MB
+[03:20:22] 22/69 OK  59.0MB  22-2026-03-20-Squirrels, Ahoy!.mp3
+[03:20:23] 23/69 OK  14.1MB  23-2026-04-22-Short Stuff Brown-Headed Cowbird.mp3
+[03:20:23] 24/69 SKIP 已存在 16.0MB
+[03:20:25] 25/69 OK  50.0MB  25-2026-05-19-Eels Alive!.mp3
+[03:20:25] 26/69 SKIP 已存在 51.4MB
+[03:20:25] 27/69 SKIP 已存在 50.7MB
+[03:20:25] 28/69 SKIP 已存在 13.8MB
+[03:20:25] 29/69 SKIP 已存在 49.6MB
+[03:20:25] 30/69 SKIP 已存在 52.0MB
+[03:20:25] 31/69 SKIP 已存在 52.7MB
+[03:20:25] 32/69 SKIP 已存在 50.6MB
+[03:20:25] 33/69 SKIP 已存在 56.5MB
+[03:20:27] 34/69 OK  49.5MB  34-2026-08-04-Beans and Rice Feeds the World.mp3
+[03:20:27] 35/69 SKIP 已存在 55.6MB
+[03:20:27] 36/69 SKIP 已存在 52.0MB
+[03:20:27] 37/69 SKIP 已存在 58.8MB
+[03:20:29] 38/69 OK  15.6MB  38-2026-04-15-Short Stuff Cherry Blossoms.mp3
+[03:20:30] 39/69 OK  15.7MB  39-2026-06-10-Short Stuff Rain Barrels!.mp3
+[03:20:30] 40/69 SKIP 已存在 61.7MB
+[03:20:30] 41/69 SKIP 已存在 55.9MB
+[03:20:31] 42/69 OK  15.8MB  42-2026-04-29-Short Stuff Wisdom Teeth.mp3
+[03:20:33] 43/69 OK  13.2MB  43-2026-05-27-Short Stuff Knuckle Cracking.mp3
+[03:20:33] 44/69 SKIP 已存在 52.5MB
+[03:20:33] 45/69 SKIP 已存在 51.4MB
+[03:20:34] 46/69 OK  15.0MB  46-2026-12-02-Short Stuff Fear of Needles.mp3
+[03:20:34] 47/69 SKIP 已存在 59.9MB
+[03:20:36] 48/69 OK  42.4MB  48-2026-04-25-Selects How Fever Dreams Work.mp3
