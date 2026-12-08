@@ -321,3 +321,7 @@ t
 [03:22:54] 62/69 OK  53.2MB  62-2026-11-19-Sign Language Interpreters Coolest Job.mp3
 [03:22:55] 63/69 OK  16.7MB  63-2026-10-14-Short Stuff Currency Symbols.mp3
 [03:22:57] 64/69 OK  47.5MB  64-2026-09-18-Mermaids Not a real thing.mp3
+[03:23:22] 65/69 OK  48.2MB  65-2026-09-18-Dragons As Real as Mermaids.mp3
+[03:23:24] 66/69 OK  52.3MB  66-2026-09-18-Will We Find Evidence of Aliens by Their Engineering Projects.mp3
+[03:23:26] 67/69 OK  54.4MB  67-2026-09-18-What's the deal with blue people.mp3
+[03:23:27] 68/69 OK  50.0MB  68-2026-09-18-What is Collective Hysteria.mp3
