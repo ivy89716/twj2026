@@ -1,0 +1,255 @@
+[02:50:28] === 启动 python 3.14.4
+[02:50:28] 磁盘剩余 95.3GB
+[02:50:28] feed HTTP 200, 10470400 字节
+[02:50:28] 匹配 69 / 69 集，合计 2.67 GB
+[02:50:30] 01/69 OK  60.0MB  01-2026-06-19-How Chaos Theory Changed the Universe.mp3
+[02:50:31] 02/69 OK  66.1MB  02-2026-06-19-How Global Warming Works.mp3
+[02:50:39] 03/69 FAIL 03-2026-06-19-How X-Rays Work.mp3  :: 直连 curl rc=0 http=200  | 大小异常 46103519/37229009 | 直连 urllib ok | 大小异常 46103519/37229009 | 原链 curl rc=0 http=200  | 大小异常 46103519/37229009 | 原链 urllib ok | 大小异常 46103519/37229009
+[02:50:41] 04/69 OK  59.4MB  04-2026-06-19-Elastics Where God and Science Smooch.mp3
+[02:50:45] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:50:50] 05/69 FAIL 05-2026-06-19-Can Nuclear Fusion Reactors Save The World.mp3  :: 直连 curl rc=0 http=200  | 大小异常 52381294/42563868 | 直连 urllib ok | 大小异常 52381294/42563868 | 原链 curl rc=0 http=200  | 大小异常 52381294/42563868 | 原链 urllib ok | 大小异常 52381294/42563868
+[02:50:52] 06/69 OK  46.2MB  06-2026-06-19-How Occam's Razor Works.mp3
+[02:50:54] 07/69 OK  73.6MB  07-2026-06-19-How Big Bang Theory Works, with Neil deGrasse Tyson.mp3
+[02:51:03] 08/69 FAIL 08-2026-06-19-How the Scientific Method Works.mp3  :: 直连 curl rc=0 http=200  | 大小异常 51435858/42224891 | 直连 urllib ok | 大小异常 51435858/42224891 | 原链 curl rc=0 http=200  | 大小异常 51435858/42224891 | 原链 urllib ok | 大小异常 51435858/42224891
+[02:51:05] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:51:10] 09/69 FAIL 09-2026-06-19-Legs! Legs! Legs! (The Periodic Table).mp3  :: 直连 curl rc=0 http=200  | 大小异常 55842827/45599501 | 直连 urllib ok | 大小异常 55842827/45599501 | 原链 curl rc=0 http=200  | 大小异常 55842827/45599501 | 原链 urllib ok | 大小异常 55842827/45599501
+[02:51:19] 10/69 FAIL 10-2026-02-12-How Lasers Work.mp3  :: 直连 curl rc=0 http=200  | 大小异常 55513818/45001744 | 直连 urllib ok | 大小异常 55513818/45001744 | 原链 curl rc=0 http=200  | 大小异常 55513818/45001744 | 原链 urllib ok | 大小异常 55513818/45001744
+[02:51:20] 11/69 OK  58.8MB  11-2026-01-20-Keeping Time.mp3
+[02:51:21] 12/69 OK  41.1MB  12-2026-10-13-Asteroooooid De-FENSE!.mp3
+[02:51:24] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:51:33] 13/69 FAIL 13-2026-07-07-Kola The World’s Deepest Hole.mp3  :: 直连 curl rc=0 http=200  | 大小异常 54091519/44608461 | 直连 urllib ok | 大小异常 54091519/44608461 | 原链 curl rc=0 http=200  | 大小异常 54091519/44608461 | 原链 urllib ok | 大小异常 54091519/44608461
+[02:51:36] 14/69 FAIL 14-2026-11-04-Short Stuff Weather Balloons.mp3  :: 直连 curl rc=0 http=200  | 大小异常 16384381/13159460 | 直连 urllib ok | 大小异常 16384381/13159460 | 原链 curl rc=0 http=200  | 大小异常 16384381/13159460 | 原链 urllib ok | 大小异常 16384381/13159460
+[02:51:40] 15/69 FAIL 15-2026-11-18-Short Stuff How Much Does A Cloud Weigh.mp3  :: 直连 curl rc=0 http=200  | 大小异常 12901956/10149747 | 直连 urllib ok | 大小异常 12901956/10149747 | 原链 curl rc=0 http=200  | 大小异常 12901956/10149747 | 原链 urllib ok | 大小异常 12901956/10149747
+[02:51:42] 16/69 OK  53.9MB  16-2026-03-20-Caterpillars Nature's Magicians.mp3
+[02:51:43] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:51:45] 17/69 OK  58.1MB  17-2026-03-20-Butterflies Caterpillars with Wings!.mp3
+[02:51:47] 18/69 OK  60.6MB  18-2026-03-20-How Snails Work.mp3
+[02:51:51] 19/69 FAIL 19-2026-03-20-The Fascinating History of Dandelions.mp3  :: 直连 curl rc=0 http=200  | 大小异常 50727254/41082028 | 直连 urllib ok | 大小异常 50727254/41082028 | 原链 curl rc=0 http=200  | 大小异常 50727254/41082028 | 原链 urllib ok | 大小异常 50727254/41082028
+[02:51:54] 20/69 OK  59.2MB  20-2026-03-20-What's Permaculture All About.mp3
+[02:51:58] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:52:00] 21/69 OK  61.9MB  21-2026-03-20-Honey Nature's Wonder Sugar.mp3
+[02:52:05] 22/69 FAIL 22-2026-03-20-Squirrels, Ahoy!.mp3  :: 直连 curl rc=0 http=200  | 大小异常 60989385/50687963 | 直连 urllib ok | 大小异常 60989385/50687963 | 原链 curl rc=0 http=200  | 大小异常 60989385/50687963 | 原链 urllib ok | 大小异常 60989385/50687963
+[02:52:08] 23/69 FAIL 23-2026-04-22-Short Stuff Brown-Headed Cowbird.mp3  :: 直连 curl rc=0 http=200  | 大小异常 14580892/11386064 | 直连 urllib ok | 大小异常 14580892/11386064 | 原链 curl rc=0 http=200  | 大小异常 14580892/11386064 | 原链 urllib ok | 大小异常 14580892/11386064
+[02:52:09] 24/69 OK  16.0MB  24-2026-05-06-Short Stuff Why do kangaroos hop.mp3
+[02:52:11] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:52:15] 25/69 FAIL 25-2026-05-19-Eels Alive!.mp3  :: 直连 curl rc=0 http=200  | 大小异常 50804249/41753361 | 直连 urllib ok | 大小异常 50804249/41753361 | 原链 curl rc=0 http=200  | 大小异常 50804249/41753361 | 原链 urllib ok | 大小异常 50804249/41753361
+[02:52:17] 26/69 OK  51.4MB  26-2026-07-25-Selects Plant Migration.mp3
+[02:52:18] 27/69 OK  50.7MB  27-2026-03-14-Selects Mangroves Nature's Best Tree.mp3
+[02:52:20] 28/69 OK  13.8MB  28-2026-07-22-Short Stuff Sardines!.mp3
+[02:52:23] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:52:24] 29/69 OK  49.6MB  29-2026-11-12-The World Needs More Manatees.mp3
+[02:52:26] 30/69 OK  52.0MB  30-2026-11-14-Selects Gobble Gobble Turkeys!.mp3
+[02:52:28] 31/69 OK  52.7MB  31-2026-09-12-Selects Wasps Not as cute as bees.mp3
+[02:52:30] 32/69 OK  50.6MB  32-2026-04-28-Save the Whales!.mp3
+[02:52:35] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:52:37] 33/69 OK  56.5MB  33-2026-04-30-How to Drink a Tree's Blood.mp3
+[02:52:46] 34/69 FAIL 34-2026-08-04-Beans and Rice Feeds the World.mp3  :: 直连 curl rc=0 http=200  | 大小异常 50821821/41721197 | 直连 urllib ok | 大小异常 50821821/41721197 | 原链 curl rc=0 http=200  | 大小异常 50821821/41721197 | 原链 urllib ok | 大小异常 50821821/41721197
+[02:52:48] 35/69 OK  55.6MB  35-2026-12-01-Can Regenerative Farming Save The Planet.mp3
+[02:52:51] 36/69 OK  52.0MB  36-2026-03-20-Wetlands! Wetlands! Wetlands!.mp3
+[02:52:55] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:52:56] 37/69 OK  58.8MB  37-2026-03-20-Composting Nature's Most Interesting Process.mp3
+[02:53:03] 38/69 FAIL 38-2026-04-15-Short Stuff Cherry Blossoms.mp3  :: 直连 curl rc=0 http=200  | 大小异常 15040223/12460632 | 直连 urllib ok | 大小异常 15040223/12460632 | 原链 curl rc=0 http=200  | 大小异常 15040223/12460632 | 原链 urllib ok | 大小异常 15040223/12460632
+[02:53:07] 39/69 FAIL 39-2026-06-10-Short Stuff Rain Barrels!.mp3  :: 直连 curl rc=0 http=200  | 大小异常 14999680/12421343 | 直连 urllib ok | 大小异常 14999680/12421343 | 原链 curl rc=0 http=200  | 大小异常 14999680/12421343 | 原链 urllib ok | 大小异常 14999680/12421343
+[02:53:09] 40/69 OK  61.7MB  40-2026-01-24-Selects The Truth Behind Cage-Free and Free-Range.mp3
+[02:53:11] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:53:13] 41/69 OK  55.9MB  41-2026-03-20-How Sneezing Works.mp3
+[02:53:17] 42/69 FAIL 42-2026-04-29-Short Stuff Wisdom Teeth.mp3  :: 直连 curl rc=0 http=200  | 大小异常 15782516/13093419 | 直连 urllib ok | 大小异常 15782516/13093419 | 原链 curl rc=0 http=200  | 大小异常 15782516/13093419 | 原链 urllib ok | 大小异常 15782516/13093419
+[02:53:23] 43/69 FAIL 43-2026-05-27-Short Stuff Knuckle Cracking.mp3  :: 直连 curl rc=0 http=200  | 大小异常 13176126/10487029 | 直连 urllib ok | 大小异常 13176126/10487029 | 原链 curl rc=0 http=200  | 大小异常 13176126/10487029 | 原链 urllib ok | 大小异常 13176126/10487029
+[02:53:25] 44/69 OK  52.5MB  44-2026-11-03-Ba-Dum-Bum Goes Your Heart!.mp3
+[02:53:27] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:53:30] 45/69 OK  51.4MB  45-2026-11-24-Protein Yes, But How Much.mp3
+[02:53:37] 46/69 FAIL 46-2026-12-02-Short Stuff Fear of Needles.mp3  :: 直连 curl rc=0 http=200  | 大小异常 14395312/11706215 | 直连 urllib ok | 大小异常 14395312/11706215 | 原链 curl rc=0 http=200  | 大小异常 14395312/11706215 | 原链 urllib ok | 大小异常 14395312/11706215
+[02:53:40] 47/69 OK  59.9MB  47-2026-08-22-Selects How Narcolepsy Works.mp3
+[02:53:47] 48/69 FAIL 48-2026-04-25-Selects How Fever Dreams Work.mp3  :: 直连 curl rc=0 http=200  | 大小异常 42209355/33917481 | 直连 urllib ok | 大小异常 42209355/33917481 | 原链 curl rc=0 http=200  | 大小异常 42209355/33917481 | 原链 urllib ok | 大小异常 42209355/33917481
+[02:53:50] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:53:51] 49/69 OK  54.1MB  49-2026-04-04-Selects The Skinny on Lyme Disease.mp3
+[02:53:54] 50/69 OK  51.7MB  50-2026-02-28-Selects How Dopamine Works.mp3
+[02:53:56] 51/69 OK  57.8MB  51-2026-02-10-How Cognitive Biases Work.mp3
+[02:54:00] 52/69 FAIL 52-2026-02-17-How Crowds Work.mp3  :: 直连 curl rc=0 http=200  | 大小异常 53453695/44221832 | 直连 urllib ok | 大小异常 53453695/44221832 | 原链 curl rc=0 http=200  | 大小异常 53453695/44221832 | 原链 urllib ok | 大小异常 53453695/44221832
+[02:54:04] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:54:05] 53/69 OK  50.8MB  53-2026-09-15-How Boredom Works.mp3
+[02:54:06] 54/69 OK  50.0MB  54-2026-09-22-Our Big Fat Dream Episode.mp3
+[02:54:10] 55/69 FAIL 55-2026-02-04-Short Stuff Color Psychology.mp3  :: 直连 curl rc=0 http=200  | 大小异常 15468215/11662331 | 直连 urllib ok | 大小异常 15468215/11662331 | 原链 curl rc=0 http=200  | 大小异常 15468215/11662331 | 原链 urllib ok | 大小异常 15468215/11662331
+[02:54:13] 56/69 FAIL 56-2026-06-24-Short Stuff Why does it feel good to be scared.mp3  :: 直连 curl rc=0 http=200  | 大小异常 15690588/11884704 | 直连 urllib ok | 大小异常 15690588/11884704 | 原链 curl rc=0 http=200  | 大小异常 15690588/11884704 | 原链 urllib ok | 大小异常 15690588/11884704
+[02:54:16] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:54:17] 57/69 OK  49.1MB  57-2026-01-15-Data Centers Can't Live With Em, Can't Live Without Em.mp3
+[02:54:21] 58/69 FAIL 58-2026-01-29-The Magnificent Golden Gate Bridge.mp3  :: 直连 curl rc=0 http=200  | 大小异常 59768242/48899232 | 直连 urllib ok | 大小异常 59768242/48899232 | 原链 curl rc=0 http=200  | 大小异常 59768242/48899232 | 原链 urllib ok | 大小异常 59768242/48899232
+[02:54:25] 59/69 FAIL 59-2026-03-18-Short Stuff Jeddah Tower.mp3  :: 直连 curl rc=0 http=200  | 大小异常 14006189/10861935 | 直连 urllib ok | 大小异常 14006189/10861935 | 原链 curl rc=0 http=200  | 大小异常 14006189/10861935 | 原链 urllib ok | 大小异常 14006189/10861935
+[02:54:29] 60/69 FAIL 60-2026-04-21-Some Silly Inventions That Became Wildly Popular.mp3  :: 直连 curl rc=0 http=200  | 大小异常 51950747/41233039 | 直连 urllib ok | 大小异常 51950747/41233039 | 原链 curl rc=0 http=200  | 大小异常 51950747/41233039 | 原链 urllib ok | 大小异常 51950747/41233039
+[02:54:30] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:54:35] 61/69 FAIL 61-2026-08-20-Rope, yeah ROPE!.mp3  :: 直连 curl rc=0 http=200  | 大小异常 51800667/41823165 | 直连 urllib ok | 大小异常 51800667/41823165 | 原链 curl rc=0 http=200  | 大小异常 51800667/41823165 | 原链 urllib ok | 大小异常 51800667/41823165
+[02:54:39] 62/69 FAIL 62-2026-11-19-Sign Language Interpreters Coolest Job.mp3  :: 直连 curl rc=0 http=200  | 大小异常 54004591/44347245 | 直连 urllib ok | 大小异常 54004591/44347245 | 原链 curl rc=0 http=200  | 大小异常 54004591/44347245 | 原链 urllib ok | 大小异常 54004591/44347245
+[02:54:42] 63/69 FAIL 63-2026-10-14-Short Stuff Currency Symbols.mp3  :: 直连 curl rc=0 http=200  | 大小异常 16339659/12588946 | 直连 urllib ok | 大小异常 16339659/12588946 | 原链 curl rc=0 http=200  | 大小异常 16339659/12588946 | 原链 urllib ok | 大小异常 16339659/12588946
+[02:54:47] 64/69 FAIL 64-2026-09-18-Mermaids Not a real thing.mp3  :: 直连 curl rc=0 http=200  | 大小异常 49795792/39550796 | 直连 urllib ok | 大小异常 49795792/39550796 | 原链 curl rc=0 http=200  | 大小异常 49795792/39550796 | 原链 urllib ok | 大小异常 49795792/39550796
+[02:54:47] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:54:51] 65/69 FAIL 65-2026-09-18-Dragons As Real as Mermaids.mp3  :: 直连 curl rc=0 http=200  | 大小异常 47122109/38542680 | 直连 urllib ok | 大小异常 47122109/38542680 | 原链 curl rc=0 http=200  | 大小异常 47122109/38542680 | 原链 urllib ok | 大小异常 47122109/38542680
+[02:54:56] 66/69 FAIL 66-2026-09-18-Will We Find Evidence of Aliens by Their Engineering Projects.mp3  :: 直连 curl rc=0 http=200  | 大小异常 52784654/43615067 | 直连 urllib ok | 大小异常 52784654/43615067 | 原链 curl rc=0 http=200  | 大小异常 52784654/43615067 | 原链 urllib ok | 大小异常 52784654/43615067
+[02:55:00] 67/69 FAIL 67-2026-09-18-What's the deal with blue people.mp3  :: 直连 curl rc=0 http=200  | 大小异常 54178100/44509052 | 直连 urllib ok | 大小异常 54178100/44509052 | 原链 curl rc=0 http=200  | 大小异常 54178100/44509052 | 原链 urllib ok | 大小异常 54178100/44509052
+[02:55:04] 68/69 FAIL 68-2026-09-18-What is Collective Hysteria.mp3  :: 直连 curl rc=0 http=200  | 大小异常 50575705/40433945 | 直连 urllib ok | 大小异常 50575705/40433945 | 原链 curl rc=0 http=200  | 大小异常 50575705/40433945 | 原链 urllib ok | 大小异常 50575705/40433945
+[02:55:04] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t
+[02:55:12] 69/69 FAIL 69-2026-09-18-The Story of the Nuclear Boy Scout.mp3  :: 直连 curl rc=0 http=200  | 大小异常 49065207/39527398 | 直连 urllib ok | 大小异常 49065207/39527398 | 原链 curl rc=0 http=200  | 大小异常 49065207/39527398 | 原链 urllib ok | 大小异常 49065207/39527398
+[02:55:12] 完成：成功 35 / 69，失败 34
+[02:55:12] 失败清单: 03-2026-06-19-How X-Rays Work.mp3, 05-2026-06-19-Can Nuclear Fusion Reactors Save The World.mp3, 08-2026-06-19-How the Scientific Method Works.mp3, 09-2026-06-19-Legs! Legs! Legs! (The Periodic Table).mp3, 10-2026-02-12-How Lasers Work.mp3, 13-2026-07-07-Kola The World’s Deepest Hole.mp3, 14-2026-11-04-Short Stuff Weather Balloons.mp3, 15-2026-11-18-Short Stuff How Much Does A Cloud Weigh.mp3, 19-2026-03-20-The Fascinating History of Dandelions.mp3, 22-2026-03-20-Squirrels, Ahoy!.mp3
+[02:55:12] commit 异常: Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+t

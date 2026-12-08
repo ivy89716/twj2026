@@ -1,33 +1,71 @@
-The Week Junior Show 2026 · 下载完成清单
-成功 0 集 / 失败 26 集
+﻿Stuff You Should Know 2026 · 科普精选（适合 10 岁）
 
-编号  日期    状态  标题
-------------------------------------------------------------------------
-W01  01-09  XX  Is it OK to sell Dinosaur Fossils at Auction?
-W02  01-16  XX  National Year of Reading and retro tech
-W03  01-23  XX  Artemis II and a model Sun
-W04  01-30  XX  National Storytelling Week and return of the lynx
-W05  02-13  XX  Winter Olympics and sending humans to space
-W06  03-06  XX  What's happening in the Middle East?
-W07  03-20  XX  How hedgehogs hear and Parliament leaving London
-W08  04-10  XX  Artemis II and wiggly bee bums
-W09  04-17  XX  School dinners and Daddy Pig's London Marathon
-W10  05-01  XX  Giant tiramisu and an amazing axolotl rescue
-W11  05-08  XX  David Attenborough's 100th birthday
-W12  05-15  XX  Campfires in the Cairngorms and top secret UFO files
-W13  07-03  XX  Sports day and beavers in your city
-W14  07-10  XX  The Hope Issue: Drone rescues and robot octopuses
-W15  07-17  XX  The Bayeux Tapestry and Neil the Seal
-W16  07-31  XX  Number 10 North and noisy museums
-W17  08-07  XX  Farming octopuses and the missing space pen
-W18  08-14  XX  Lucky lotto ticket and giant cars
-W19  08-21  XX  Total solar eclipse and hidden gold
-W20  08-28  XX  Runny egg warning and Snowdon queues
-W21  09-11  XX  Fast fashion fees and a fossil hunter’s blue plaque
-W22  09-18  XX  Slowing down AI and woolly glaciers
-W23  10-09  XX  Hope for wildlife and world champion porridge
-W24  11-06  XX  Talking about cancer and the US midterms
-W25  11-20  XX  Ukraine’s Starshield plea and pineapple on pizza
-W26  12-04  XX  Pioneering astronauts and smaller Brussels sprouts
-
-失败：W01, W02, W03, W04, W05, W06, W07, W08, W09, W10, W11, W12, W13, W14, W15, W16, W17, W18, W19, W20, W21, W22, W23, W24, W25, W26
+01  2026-06-19  混沌理论：天气为什么算不准  （The Stuff You Should Know Doin’ Science Playlist: How Chaos Theory Changed the Universe）
+02  2026-06-19  温室效应到底怎么运作  （The Stuff You Should Know Doin’ Science Playlist: How Global Warming Works）
+03  2026-06-19  X 光怎么看见骨头  （The Stuff You Should Know Doin’ Science Playlist: How X-Rays Work）
+04  2026-06-19  弹性的物理  （The Stuff You Should Know Doin’ Science Playlist: Elastics: Where God and Science Smooch）
+05  2026-06-19  核聚变能不能救世界  （The Stuff You Should Know Doin’ Science Playlist: Can Nuclear Fusion Reactors Save The World?）
+06  2026-06-19  奥卡姆剃刀：最简单的解释  （The Stuff You Should Know Doin’ Science Playlist: How Occam's Razor Works）
+07  2026-06-19  大爆炸，嘉宾是尼尔·泰森  （The Stuff You Should Know Doin’ Science Playlist: How Big Bang Theory Works, with Neil deGrasse Tyson）
+08  2026-06-19  科学方法是怎么来的  （The Stuff You Should Know Doin’ Science Playlist: How the Scientific Method Works）
+09  2026-06-19  元素周期表  （The Stuff You Should Know Doin’ Science Playlist: Legs! Legs! Legs! (The Periodic Table)）
+10  2026-02-12  激光  （How Lasers Work）
+11  2026-01-20  人类怎么计时  （Keeping Time）
+12  2026-10-13  小行星撞地球怎么防  （Asteroooooid De-FENSE!）
+13  2026-07-07  地球最深的那个洞  （Kola: The World’s Deepest Hole）
+14  2026-11-04  气象气球飞上去干嘛  （Short Stuff: Weather Balloons）
+15  2026-11-18  一朵云有多重  （Short Stuff: How Much Does A Cloud Weigh）
+16  2026-03-20  毛毛虫怎么变蝴蝶  （Caterpillars: Nature's Magicians）
+17  2026-03-20  蝴蝶  （Butterflies: Caterpillars with Wings!）
+18  2026-03-20  蜗牛  （How Snails Work）
+19  2026-03-20  蒲公英  （The Fascinating History of Dandelions）
+20  2026-03-20  永续农业  （What's Permaculture All About?）
+21  2026-03-20  蜂蜜为什么不会坏  （Honey: Nature's Wonder Sugar）
+22  2026-03-20  松鼠  （Squirrels, Ahoy!）
+23  2026-04-22  巢寄生的牛鹂  （Short Stuff: Brown-Headed Cowbird）
+24  2026-05-06  袋鼠为什么要跳  （Short Stuff: Why do kangaroos hop?）
+25  2026-05-19  鳗鱼的一生  （Eels Alive!）
+26  2026-07-25  植物也会迁徙  （Selects: Plant Migration）
+27  2026-03-14  红树林  （Selects: Mangroves: Nature's Best Tree?）
+28  2026-07-22  沙丁鱼  （Short Stuff: Sardines!）
+29  2026-11-12  海牛  （The World Needs More Manatees）
+30  2026-11-14  火鸡  （Selects: Gobble Gobble: Turkeys!）
+31  2026-09-12  黄蜂其实很重要  （Selects: Wasps: Not as cute as bees）
+32  2026-04-28  为什么要救鲸鱼  （Save the Whales!）
+33  2026-04-30  枫糖是怎么从树里来的  （How to Drink a Tree's Blood）
+34  2026-08-04  豆子加米饭养活世界  （Beans and Rice Feeds the World）
+35  2026-12-01  再生农业  （Can Regenerative Farming Save The Planet?）
+36  2026-03-20  湿地为什么重要  （Wetlands! Wetlands! Wetlands!）
+37  2026-03-20  堆肥  （Composting: Nature's Most Interesting Process）
+38  2026-04-15  樱花  （Short Stuff: Cherry Blossoms）
+39  2026-06-10  接雨水  （Short Stuff: Rain Barrels!）
+40  2026-01-24  散养鸡蛋的真相  （Selects: The Truth Behind Cage-Free and Free-Range）
+41  2026-03-20  打喷嚏  （How Sneezing Works）
+42  2026-04-29  智齿为什么没用还疼  （Short Stuff: Wisdom Teeth）
+43  2026-05-27  掰手指会不会得关节炎  （Short Stuff: Knuckle Cracking）
+44  2026-11-03  心跳的声音  （Ba-Dum-Bum Goes Your Heart!）
+45  2026-11-24  蛋白质吃多少才够  （Protein: Yes, But How Much?）
+46  2026-12-02  为什么怕打针  （Short Stuff: Fear of Needles）
+47  2026-08-22  发作性睡病  （Selects: How Narcolepsy Works）
+48  2026-04-25  发烧为什么会做怪梦  （Selects: How Fever Dreams Work）
+49  2026-04-04  莱姆病与蜱虫  （Selects: The Skinny on Lyme Disease）
+50  2026-02-28  多巴胺  （Selects: How Dopamine Works）
+51  2026-02-10  认知偏差  （How Cognitive Biases Work）
+52  2026-02-17  人群为什么会失控  （How Crowds Work）
+53  2026-09-15  无聊有什么用  （How Boredom Works）
+54  2026-09-22  人为什么会做梦  （Our Big Fat Dream Episode）
+55  2026-02-04  颜色心理学  （Short Stuff: Color Psychology）
+56  2026-06-24  为什么害怕会爽  （Short Stuff: Why does it feel good to be scared?）
+57  2026-01-15  数据中心  （Data Centers: Can't Live With Em, Can't Live Without Em）
+58  2026-01-29  金门大桥怎么建的  （The Magnificent Golden Gate Bridge）
+59  2026-03-18  世界第一高楼  （Short Stuff: Jeddah Tower）
+60  2026-04-21  改变世界的蠢发明  （Some Silly Inventions That Became Wildly Popular）
+61  2026-08-20  绳子  （Rope, yeah ROPE!）
+62  2026-11-19  手语翻译  （Sign Language Interpreters: Coolest Job?）
+63  2026-10-14  货币符号 $ ¥ € 的来历  （Short Stuff: Currency Symbols）
+64  2026-09-18  美人鱼为什么不存在  （SYSK Gets Weird Playlist: Mermaids: Not a real thing）
+65  2026-09-18  龙是怎么被想出来的  （SYSK Gets Weird Playlist: Dragons: As Real as Mermaids）
+66  2026-09-18  找外星人要看工程痕迹  （SYSK Gets Weird Playlist: Will We Find Evidence of Aliens by Their Engineering Projects?）
+67  2026-09-18  蓝皮肤的人：一种真实遗传病  （SYSK Gets Weird Playlist: What's the deal with blue people?）
+68  2026-09-18  集体癔症  （SYSK Gets Weird Playlist: What is Collective Hysteria?）
+69  2026-09-18  那个在自家后院造核反应堆的少年  （SYSK Gets Weird Playlist: The Story of the Nuclear Boy Scout）
