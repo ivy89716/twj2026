@@ -325,3 +325,5 @@ t
 [03:23:24] 66/69 OK  52.3MB  66-2026-09-18-Will We Find Evidence of Aliens by Their Engineering Projects.mp3
 [03:23:26] 67/69 OK  54.4MB  67-2026-09-18-What's the deal with blue people.mp3
 [03:23:27] 68/69 OK  50.0MB  68-2026-09-18-What is Collective Hysteria.mp3
+[03:24:01] 69/69 OK  48.2MB  69-2026-09-18-The Story of the Nuclear Boy Scout.mp3
+[03:24:01] 完成：成功 69 / 69，失败 0
