@@ -253,3 +253,15 @@ Run
   git config --global user.name "Your Name"
 
 t
+[03:19:40] === 启动 python 3.14.4
+[03:19:40] 磁盘剩余 89.5GB
+[03:19:40] feed HTTP 200, 10470400 字节
+[03:19:40] 匹配 69 / 69 集，合计 2.67 GB
+[03:19:40] 01/69 SKIP 已存在 60.0MB
+[03:19:40] 02/69 SKIP 已存在 66.1MB
+[03:19:42] 03/69 OK  46.5MB  03-2026-06-19-How X-Rays Work.mp3
+[03:19:42] 04/69 SKIP 已存在 59.4MB
+[03:19:44] 05/69 OK  51.9MB  05-2026-06-19-Can Nuclear Fusion Reactors Save The World.mp3
+[03:19:44] 06/69 SKIP 已存在 46.2MB
+[03:19:44] 07/69 SKIP 已存在 73.6MB
+[03:19:46] 08/69 OK  51.5MB  08-2026-06-19-How the Scientific Method Works.mp3
