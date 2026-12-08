@@ -317,3 +317,7 @@ t
 [03:22:31] 58/69 OK  57.1MB  58-2026-01-29-The Magnificent Golden Gate Bridge.mp3
 [03:22:33] 59/69 OK  14.3MB  59-2026-03-18-Short Stuff Jeddah Tower.mp3
 [03:22:34] 60/69 OK  50.6MB  60-2026-04-21-Some Silly Inventions That Became Wildly Popular.mp3
+[03:22:52] 61/69 OK  50.8MB  61-2026-08-20-Rope, yeah ROPE!.mp3
+[03:22:54] 62/69 OK  53.2MB  62-2026-11-19-Sign Language Interpreters Coolest Job.mp3
+[03:22:55] 63/69 OK  16.7MB  63-2026-10-14-Short Stuff Currency Symbols.mp3
+[03:22:57] 64/69 OK  47.5MB  64-2026-09-18-Mermaids Not a real thing.mp3
