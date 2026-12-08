@@ -309,3 +309,7 @@ t
 [03:22:10] 50/69 SKIP 已存在 51.7MB
 [03:22:10] 51/69 SKIP 已存在 57.8MB
 [03:22:12] 52/69 OK  52.1MB  52-2026-02-17-How Crowds Work.mp3
+[03:22:21] 53/69 SKIP 已存在 50.8MB
+[03:22:21] 54/69 SKIP 已存在 50.0MB
+[03:22:22] 55/69 OK  15.1MB  55-2026-02-04-Short Stuff Color Psychology.mp3
+[03:22:24] 56/69 OK  15.3MB  56-2026-06-24-Short Stuff Why does it feel good to be scared.mp3
