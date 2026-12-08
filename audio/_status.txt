@@ -305,3 +305,7 @@ t
 [03:20:34] 46/69 OK  15.0MB  46-2026-12-02-Short Stuff Fear of Needles.mp3
 [03:20:34] 47/69 SKIP 已存在 59.9MB
 [03:20:36] 48/69 OK  42.4MB  48-2026-04-25-Selects How Fever Dreams Work.mp3
+[03:22:10] 49/69 SKIP 已存在 54.1MB
+[03:22:10] 50/69 SKIP 已存在 51.7MB
+[03:22:10] 51/69 SKIP 已存在 57.8MB
+[03:22:12] 52/69 OK  52.1MB  52-2026-02-17-How Crowds Work.mp3
