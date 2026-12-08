@@ -1,21 +1,20 @@
 # -*- coding: utf-8 -*-
 """在 GitHub Actions 上抓取 Stuff You Should Know 2026 年科普精选 69 集。
-本地验证：python run.py --dry（只解析、不下载）
+诊断信息写进 audio/_status.txt 并随每次提交推送，失败也能远程查看。
 """
-import os, re, sys, time, shutil, subprocess, urllib.request
+import os, re, sys, shutil, subprocess, time, traceback, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
-from concurrent.futures import ThreadPoolExecutor
 
 FEED = ("https://www.omnycontent.com/d/playlist/"
         "e73c998e-6e60-432f-8610-ae210140c5b1/"
         "a91018a4-ea4f-4130-bf55-ae270180c327/"
         "44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss")
 YEAR = "2026"
-TMP = "_dl"
 OUT = "audio"
-BATCH = 8
-UA = "Mozilla/5.0 (compatible; podcast-fetch/1.0)"
+STAT = os.path.join(OUT, "_status.txt")
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 SEL = [
     ('how chaos theory changed the universe', '混沌理论：天气为什么算不准'),
@@ -93,6 +92,16 @@ PREFIX = ("the stuff you should know doin science playlist:",
           "sysk gets weird playlist:", "sysk doin science playlist:")
 
 
+def log(msg):
+    line = "[%s] %s" % (time.strftime("%H:%M:%S"), msg)
+    print(line, flush=True)
+    try:
+        with open(STAT, "a", encoding="utf-8") as f:
+            f.write(line + "\n")
+    except Exception:
+        pass
+
+
 def norm(t):
     s = t.lower().replace("\u2019", "").replace("'", "")
     for p in PREFIX:
@@ -113,9 +122,28 @@ def safe(name):
     return re.sub(r"\s+", " ", name).strip()[:80]
 
 
+def git(*args):
+    return subprocess.run(["git"] + list(args), capture_output=True, text=True)
+
+
+def commit_push(msg):
+    git("add", "-A", OUT)
+    c = git("commit", "-m", msg)
+    if c.returncode != 0 and "nothing to commit" not in (c.stdout + c.stderr):
+        log("commit 异常: %s" % (c.stderr.strip()[:160]))
+    p = git("push")
+    if p.returncode != 0:
+        log("push 失败: %s" % (p.stderr.strip()[:200]))
+        return False
+    return True
+
+
 def collect():
     req = urllib.request.Request(FEED, headers={"User-Agent": UA})
-    raw = urllib.request.urlopen(req, timeout=300).read()
+    with urllib.request.urlopen(req, timeout=300) as r:
+        code = r.status
+        raw = r.read()
+    log("feed HTTP %s, %d 字节" % (code, len(raw)))
     ch = ET.fromstring(raw).find("channel")
     order = {k: i for i, (k, _) in enumerate(SEL, 1)}
     cn = dict(SEL)
@@ -143,95 +171,121 @@ def collect():
     return rows
 
 
-def dl(r, tries=4):
-    dst = os.path.join(TMP, r["file"])
-    for k in range(tries):
-        try:
-            req = urllib.request.Request(r["url"], headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=600) as resp, open(dst, "wb") as f:
-                while True:
-                    b = resp.read(1 << 18)
-                    if not b:
-                        break
-                    f.write(b)
-            sz = os.path.getsize(dst)
-            if sz > 1_000_000 and (r["size"] == 0 or abs(sz - r["size"]) < r["size"] * 0.2):
-                print("OK   %s %.1fMB" % (r["file"], sz / 1e6), flush=True)
-                return True
-            os.remove(dst)
-        except Exception as ex:
+def try_curl(r, dst):
+    exe = shutil.which("curl") or "/usr/bin/curl"
+    try:
+        p = subprocess.run([exe, "-sS", "-L", "--fail", "--retry", "2", "--retry-delay", "2",
+                            "--max-time", "900", "-A", UA, "-o", dst,
+                            "-w", "%{http_code}", r["url"]],
+                           capture_output=True, text=True, timeout=1000)
+        code = (p.stdout or "").strip().split("\n")[-1][:8]
+        return p.returncode == 0, "curl rc=%d http=%s %s" % (
+            p.returncode, code, (p.stderr or "").strip().replace("\n", " ")[:120])
+    except Exception as ex:
+        return False, "curl 异常 %s" % str(ex)[:120]
+
+
+def try_urllib(r, dst):
+    try:
+        req = urllib.request.Request(r["url"], headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=600) as resp, open(dst, "wb") as f:
+            shutil.copyfileobj(resp, f, 1 << 18)
+        return True, "urllib ok"
+    except Exception as ex:
+        return False, "urllib 异常 %s" % str(ex)[:120]
+
+
+def real_url(u):
+    """剥掉 podtrac / pscrb 的广告跳转前缀，直取 traffic.omny.fm 的真实地址。"""
+    if "traffic.omny.fm/" in u:
+        tail = u.split("traffic.omny.fm/", 1)[1]
+        return "https://traffic.omny.fm/" + tail, True
+    return u, False
+
+
+def fetch(r):
+    dst = os.path.join(OUT, r["file"] + ".part")
+    notes = []
+    direct, stripped = real_url(r["url"])
+    targets = [(direct, stripped)]
+    if stripped:
+        targets.append((r["url"], False))
+    for u, is_direct in targets:
+        r["url"] = u
+        for name, fn in (("curl", try_curl), ("urllib", try_urllib)):
             if os.path.exists(dst):
                 os.remove(dst)
-            if k == tries - 1:
-                print("FAIL %s :: %s" % (r["file"], str(ex)[:100]), flush=True)
-        time.sleep(3 + k * 4)
-    return False
-
-
-def git(*args):
-    subprocess.run(["git"] + list(args), check=True)
+            ok, note = fn(r, dst)
+            notes.append(("直连 " if is_direct else "原链 ") + note)
+            if ok and os.path.exists(dst) and os.path.getsize(dst) > 1_000_000:
+                sz = os.path.getsize(dst)
+                if r["size"] and abs(sz - r["size"]) > r["size"] * 0.2:
+                    notes.append("大小异常 %d/%d" % (sz, r["size"]))
+                    os.remove(dst)
+                    continue
+                os.replace(dst, os.path.join(OUT, r["file"]))
+                return True, "%.1fMB" % (sz / 1e6), notes
+    if os.path.exists(dst):
+        os.remove(dst)
+    return False, "", notes
 
 
 def main():
-    dry = "--dry" in sys.argv
-    rows = collect()
-    total = sum(r["size"] for r in rows) / 1e9
-    print("选中 %d / %d 集，合计 %.2f GB" % (len(rows), len(SEL), total), flush=True)
-    for r in rows:
-        print("  %s" % r["file"], flush=True)
-    if dry:
-        return
-    if len(rows) < len(SEL) * 0.9:
-        raise SystemExit("匹配不足 90%（%d/%d），中止" % (len(rows), len(SEL)))
-
-    shutil.rmtree(TMP, ignore_errors=True)
-    os.makedirs(TMP, exist_ok=True)
-    ok = 0
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        for good in ex.map(dl, rows):
-            ok += 1 if good else 0
-    print("下载成功 %d/%d" % (ok, len(rows)), flush=True)
-    if ok < len(rows) * 0.85:
-        raise SystemExit("成功数不足 85%（%d/%d），不改动 audio/" % (ok, len(rows)))
-
-    git("config", "user.name", "audio-bot")
-    git("config", "user.email", "audio-bot@users.noreply.github.com")
-    git("config", "--local", "http.postBuffer", "2147483648")
-
-    shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT, exist_ok=True)
+    log("=== 启动 python %s" % sys.version.split()[0])
+    du = shutil.disk_usage("/")
+    log("磁盘剩余 %.1fGB" % (du.free / 1e9))
+
+    try:
+        rows = collect()
+    except Exception:
+        log("collect 失败:\n%s" % traceback.format_exc()[:900])
+        commit_push("diag: collect failed")
+        return
+
+    total = sum(r["size"] for r in rows)
+    log("匹配 %d / %d 集，合计 %.2f GB" % (len(rows), len(SEL), total / 1e9))
+    if len(rows) < len(SEL) * 0.9:
+        log("匹配数不足 90%，中止（不删除已有文件）")
+        commit_push("diag: match %d/%d" % (len(rows), len(SEL)))
+        return
+
+    keep = set(r["file"] for r in rows)
+    ok = 0
+    fails = []
+    cleaned = False
+    for n, r in enumerate(rows, 1):
+        good, note, notes = fetch(r)
+        if good:
+            ok += 1
+            if not cleaned:
+                cleaned = True
+                for f in os.listdir(OUT):
+                    if f.endswith(".mp3") and f not in keep:
+                        os.remove(os.path.join(OUT, f))
+            log("%02d/%d OK  %s  %s" % (n, len(rows), note, r["file"]))
+        else:
+            fails.append(r["file"])
+            log("%02d/%d FAIL %s  :: %s" % (n, len(rows), r["file"], " | ".join(notes)))
+        if n % 4 == 0:
+            commit_push("audio: %d/%d" % (ok, n))
+
     with open(os.path.join(OUT, "list.txt"), "w", encoding="utf-8-sig") as f:
         f.write("Stuff You Should Know 2026 · 科普精选（适合 10 岁）\n\n")
         for r in rows:
             f.write("%02d  %s  %s  （%s）\n" % (r["idx"], r["dt"], r["cn"], r["t"]))
     with open(os.path.join(OUT, "files.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(r["file"] for r in rows))
-
-    done = 0
-    for start in range(0, len(rows), BATCH):
-        for r in rows[start:start + BATCH]:
-            src = os.path.join(TMP, r["file"])
-            if os.path.exists(src):
-                shutil.move(src, os.path.join(OUT, r["file"]))
-                done += 1
-        git("add", "-A", OUT)
-        try:
-            git("commit", "-m", "audio: batch %02d-%02d (%d files)" % (start + 1, start + BATCH, done))
-        except subprocess.CalledProcessError:
-            pass
-        for attempt in range(3):
-            try:
-                git("push")
-                break
-            except subprocess.CalledProcessError as ex:
-                print("push 失败，重试 %d: %s" % (attempt + 1, ex), flush=True)
-                time.sleep(15)
-                subprocess.run(["git", "pull", "--rebase", "--no-edit"], check=False)
-        print("已推送 %d 个文件" % done, flush=True)
-
-    shutil.rmtree(TMP, ignore_errors=True)
-    print("全部完成：%d 个文件" % done, flush=True)
+        f.write("\n".join(r["file"] for r in rows if r["file"] not in fails))
+    log("完成：成功 %d / %d，失败 %d" % (ok, len(rows), len(fails)))
+    if fails:
+        log("失败清单: %s" % ", ".join(fails[:10]))
+    commit_push("audio: 完成 %d/%d" % (ok, len(rows)))
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        log("顶层异常:\n%s" % traceback.format_exc()[:1200])
+        commit_push("diag: crash")
+        raise
